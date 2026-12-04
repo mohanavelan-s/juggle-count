@@ -1,0 +1,42 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Build, binaries & release archives
+build/
+dist/
+*.spec
+*.exe
+*.zip
+*.7z
+
+# Runtime artifacts, logs & model caches
+logs/
+*.log
+exports/
+runs/
+models/runs/
+models/.cache/
+
+# Large (>100 MB) fine-tuned weights (hosted via GitHub Releases / download_models.py)
+models/juggle_ball_rfdetr.pth
+
+# Raw/curated training datasets
+data/juggle_dataset/
+data/juggle_dataset_coco/
+data/raw_sessions/
+
+# Secrets & local IDE files
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+.vscode/
+.idea/

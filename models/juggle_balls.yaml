@@ -1,0 +1,8 @@
+# YOLO dataset specification for dedicated single-class juggling ball detection
+path: ../data/juggle_dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: ball
